@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Checker Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="password-checker">
+    <h2>🔐 Password Security Analyzer</h2>
+
+    <input 
+      type="password" 
+      id="password" 
+      class="password-input" 
+      placeholder="Introduce una contraseña…" 
+      oninput="analizarPassword()"
+    />
+
+    <div class="strength-bar">
+      <div id="barra" class="strength-fill"></div>
+    </div>
+
+    <ul id="info" class="result-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
